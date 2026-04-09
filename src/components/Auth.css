@@ -1,0 +1,33 @@
+body{
+margin:0;
+font-family: Arial;
+background: linear-gradient(to right,#dfe9f3,#ffffff);
+}
+
+.login-container{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.login-card{
+width:350px;
+background:white;
+padding:40px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#4aa3df;
+color:white;
+border:none;
+}
